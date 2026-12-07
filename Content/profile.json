@@ -56,9 +56,9 @@
   },
   "Project5": {
     "Title": "SupaKool: Mobile Hydro-Powered Refrigerator",
-    "Desc": "Senior Capstone Project.",
+    "Desc": "Senior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027",
     "GitHubRepo": "https://github.com/samuel-martin-vick/SupaKool",
-    "MainImage": "juniorPCB.jpg",
-    "DetailImages": ["juniorPCB.jpg", "5Aoutput.jpg", "juniorPCBlayout.png"]
+    "MainImage": "waterwheel.jpg",
+    "DetailImages": ["waterwheel.jpg", "refrigerationtest.png", "chargecontroller.jpg"]
   }
 }
