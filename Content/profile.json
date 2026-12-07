@@ -53,5 +53,12 @@
     "GitHubRepo": "https://github.com/samuel-martin-vick/Buck-Converter-5A",
     "MainImage": "juniorPCB.jpg",
     "DetailImages": ["juniorPCB.jpg", "5Aoutput.jpg", "juniorPCBlayout.png"]
+  },
+  "Project5": {
+    "Title": "SupaKool: Mobile Hydro-Powered Refrigerator",
+    "Desc": "Senior Capstone Project.",
+    "GitHubRepo": "https://github.com/samuel-martin-vick/SupaKool",
+    "MainImage": "juniorPCB.jpg",
+    "DetailImages": ["juniorPCB.jpg", "5Aoutput.jpg", "juniorPCBlayout.png"]
   }
 }
