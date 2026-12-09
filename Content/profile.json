@@ -27,18 +27,18 @@
   "Resume": "Vick Sam Resume Portfolio.pdf"  
 },
 "Project1": {
-    "Title": "25 kHz Filter",
-    "Desc": "This circuit takes in a signal, and if a 3V 25kHz component is present, it will turn on an LED.",
-    "GitHubRepo": "https://github.com/samuel-martin-vick/25-kHz-Filter-Project",
-    "MainImage": "setup.png",
-    "DetailImages": ["setup.png","scope_0.png","LED turns on.png"]
+    "Title": "SupaKool: Mobile Hydro-Powered Refrigerator",
+    "Desc": "Senior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027",
+    "GitHubRepo": "https://github.com/samuel-martin-vick/SupaKool",
+    "MainImage": "waterwheel.jpg",
+    "DetailImages": ["waterwheel.jpg", "refrigerationtest.png", "chargecontroller.jpg"]
   },
   "Project2": {
-    "Title": "Dual-Adjustable-Power-Supply-with-Multiple-Output-Levels",
-    "Desc": "This board takes a 120V AC input and uses several linear regulators (and one op amp) to create seven output voltage levels",
-    "GitHubRepo": "https://github.com/samuel-martin-vick/Dual-Adjustable-Power-Supply-with-Multiple-Output-Levels",
-    "MainImage": "elec1PCBphoto.jpg",
-    "DetailImages": ["elec1PCBphoto.jpg","elec1altiumtraces.png","elec1breadboard.jpg"]
+    "Title": "Buck Converter 24V to 5V 5A",
+    "Desc": "Designed circuit in Altium, soldered through-hole components on PCB, and tested circuit output up to 5A successfully.",
+    "GitHubRepo": "https://github.com/samuel-martin-vick/Buck-Converter-5A",
+    "MainImage": "juniorPCB.jpg",
+    "DetailImages": ["juniorPCB.jpg", "5Aoutput.jpg", "juniorPCBlayout.png"]
   },
   "Project3": {
     "Title": "Flyback Converter 120VAC to 3.3VDC and Variable Output Buck-Boost Converter",
@@ -48,17 +48,17 @@
     "DetailImages": ["elec2PCBphoto.jpg", "voltage readout.png", "flyback schematic.png"]
   },
   "Project4": {
-    "Title": "Buck Converter 24V to 5V 5A",
-    "Desc": "Designed circuit in Altium, soldered through-hole components on PCB, and tested circuit output up to 5A successfully.",
-    "GitHubRepo": "https://github.com/samuel-martin-vick/Buck-Converter-5A",
-    "MainImage": "juniorPCB.jpg",
-    "DetailImages": ["juniorPCB.jpg", "5Aoutput.jpg", "juniorPCBlayout.png"]
+    "Title": "Dual-Adjustable-Power-Supply-with-Multiple-Output-Levels",
+    "Desc": "This board takes a 120V AC input and uses several linear regulators (and one op amp) to create seven output voltage levels",
+    "GitHubRepo": "https://github.com/samuel-martin-vick/Dual-Adjustable-Power-Supply-with-Multiple-Output-Levels",
+    "MainImage": "elec1PCBphoto.jpg",
+    "DetailImages": ["elec1PCBphoto.jpg","elec1altiumtraces.png","elec1breadboard.jpg"]
   },
   "Project5": {
-    "Title": "SupaKool: Mobile Hydro-Powered Refrigerator",
-    "Desc": "Senior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027",
-    "GitHubRepo": "https://github.com/samuel-martin-vick/SupaKool",
-    "MainImage": "waterwheel.jpg",
-    "DetailImages": ["waterwheel.jpg", "refrigerationtest.png", "chargecontroller.jpg"]
+    "Title": "25 kHz Filter",
+    "Desc": "This circuit takes in a signal, and if a 3V 25kHz component is present, it will turn on an LED.",
+    "GitHubRepo": "https://github.com/samuel-martin-vick/25-kHz-Filter-Project",
+    "MainImage": "setup.png",
+    "DetailImages": ["setup.png","scope_0.png","LED turns on.png"]
   }
 }
