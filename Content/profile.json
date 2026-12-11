@@ -28,7 +28,7 @@
 },
 "Project1": {
     "Title": "SupaKool: Mobile Hydro-Powered Refrigerator (Group)",
-    "Desc": "Senior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027.This project is designed a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation. Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing a better generation system is our next priority. The picture shows a Model waterwheel built to test out generators. Go to the repo for more info.",
+    "Desc": "Senior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027. This project is a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation. Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing a better generation system is our next priority. The picture shows a model waterwheel built to test out generators. Go to the repo for more info.",
     "GitHubRepo": "https://github.com/samuel-martin-vick/SupaKool",
     "MainImage": "waterwheel.jpg",
     "DetailImages": ["waterwheel.jpg", "refrigerationtest.png", "chargecontroller.jpg"]
@@ -56,7 +56,7 @@
   },
   "Project5": {
     "Title": "25 kHz Filter (Individual)",
-    "Desc": "This circuit takes in a signal, and if a 3V 25kHz component is present, it will turn on an LED. This involved designing the component values for the filter circuit. The picture shows the breadboard circuit being tested with a signal generator for input and an oscillscope to show the output.",
+    "Desc": "This circuit takes in a signal, and if a 3V 25kHz component is present, it will turn on an LED. This involved designing the component values for the filter circuit. The picture shows the breadboard circuit being tested with a signal generator for input and an oscilloscope to show the output.",
     "GitHubRepo": "https://github.com/samuel-martin-vick/25-kHz-Filter-Project",
     "MainImage": "setup.png",
     "DetailImages": ["setup.png","scope_0.png","LED turns on.png"]
