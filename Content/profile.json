@@ -27,36 +27,36 @@
   "Resume": "Vick Sam Resume Portfolio.pdf"  
 },
 "Project1": {
-    "Title": "SupaKool: Mobile Hydro-Powered Refrigerator",
-    "Desc": "Group\nSenior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027.This project is designed a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation. Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing a better generation system is our next priority. The picture shows a Model waterwheel built to test out generators. Go to the repo for more info.",
+    "Title": "SupaKool: Mobile Hydro-Powered Refrigerator (Group)",
+    "Desc": "Senior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027.This project is designed a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation. Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing a better generation system is our next priority. The picture shows a Model waterwheel built to test out generators. Go to the repo for more info.",
     "GitHubRepo": "https://github.com/samuel-martin-vick/SupaKool",
     "MainImage": "waterwheel.jpg",
     "DetailImages": ["waterwheel.jpg", "refrigerationtest.png", "chargecontroller.jpg"]
   },
   "Project2": {
-    "Title": "Buck Converter 24V to 5V 5A",
-    "Desc": "Designed circuit in Altium, soldered through-hole components on PCB, and tested circuit output up to 5A successfully.",
+    "Title": "Buck Converter 24V to 5V 5A (Group)",
+    "Desc": "Designed circuit in Altium, soldered through-hole components on PCB, and tested circuit output up to 5A successfully. Picture 1 is the final assembled and tested PCB. Picture 2 shows the tested setup where the board is outputting 5A at 4.6V. Picture 3 shows the Altium trace layout. ",
     "GitHubRepo": "https://github.com/samuel-martin-vick/Buck-Converter-5A",
     "MainImage": "juniorPCB.jpg",
     "DetailImages": ["juniorPCB.jpg", "5Aoutput.jpg", "juniorPCBlayout.png"]
   },
   "Project3": {
-    "Title": "Flyback Converter 120VAC to 3.3VDC and Variable Output Buck-Boost Converter",
-    "Desc": "This board has two separate converter. One is a flyback converter that converts 120VAC to 3.3V DC. The other converts 12VAC to a variable 1.2V to 5.2V output",
+    "Title": "Flyback Converter 120VAC to 3.3VDC and Variable Output Buck-Boost Converter (Group)",
+    "Desc": "This board has two separate converters. One is a flyback converter that converts 120VAC to 3.3V DC. The other converts 12VAC to a variable 1.2V to 5.2V output. Me and my teammate designed the PCB layout in Altium. We soldered all the SMT components and tested the final board. Picture 1 shows the PCB. Picture 2 shows the successful test of the flyback converter. Picture 3 shows the circuit schematic.",
     "GitHubRepo": "https://github.com/samuel-martin-vick/Flyback-Converter-and-Buck-Booster",
     "MainImage": "elec2PCBphoto.jpg",
     "DetailImages": ["elec2PCBphoto.jpg", "voltage readout.png", "flyback schematic.png"]
   },
   "Project4": {
-    "Title": "Dual-Adjustable-Power-Supply-with-Multiple-Output-Levels",
-    "Desc": "This board takes a 120V AC input and uses several linear regulators (and one op amp) to create seven output voltage levels",
+    "Title": "Dual Adjustable Power Supply with Multiple Output Levels (Individual)",
+    "Desc": "This board takes a 120V AC input and uses several linear regulators (and one op amp) to create seven output voltage levels. The picture shows the PCB which I designed the trace layout of, soldered the components to, and successfully tested all outputs.",
     "GitHubRepo": "https://github.com/samuel-martin-vick/Dual-Adjustable-Power-Supply-with-Multiple-Output-Levels",
     "MainImage": "elec1PCBphoto.jpg",
     "DetailImages": ["elec1PCBphoto.jpg","elec1altiumtraces.png","elec1breadboard.jpg"]
   },
   "Project5": {
-    "Title": "25 kHz Filter",
-    "Desc": "This circuit takes in a signal, and if a 3V 25kHz component is present, it will turn on an LED.",
+    "Title": "25 kHz Filter (Individual)",
+    "Desc": "This circuit takes in a signal, and if a 3V 25kHz component is present, it will turn on an LED. This involved designing the component values for the filter circuit. The picture shows the breadboard circuit being tested with a signal generator for input and an oscillscope to show the output.",
     "GitHubRepo": "https://github.com/samuel-martin-vick/25-kHz-Filter-Project",
     "MainImage": "setup.png",
     "DetailImages": ["setup.png","scope_0.png","LED turns on.png"]
