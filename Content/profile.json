@@ -28,7 +28,7 @@
 },
 "Project1": {
     "Title": "SupaKool: Mobile Hydro-Powered Refrigerator",
-    "Desc": "Senior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027",
+    "Desc": "Group\nSenior Capstone Project. Started in Fall 2026. Will be completed in Spring 2027.This project is designed a mobile refrigerator that is powered by run-of-the-river hydropower. We are aiming for 10~100W of power generation. Currently the generator-waterwheel system we have tested produces a max power of 1.6W, so designing a better generation system is our next priority. The picture shows a Model waterwheel built to test out generators. Go to the repo for more info.",
     "GitHubRepo": "https://github.com/samuel-martin-vick/SupaKool",
     "MainImage": "waterwheel.jpg",
     "DetailImages": ["waterwheel.jpg", "refrigerationtest.png", "chargecontroller.jpg"]
